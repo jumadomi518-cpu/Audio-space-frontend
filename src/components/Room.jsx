@@ -391,7 +391,7 @@ console.log("[PRODUCER] Created:", {
 const consumingProducers = useRef(new Set());
 
 const consumeProducer = (producerData) => {
- if (producerData.participantId === participantId) return;
+  if (producerData.participantId === participantId) return;
   const ws = wsRef.current;
 
 
@@ -419,7 +419,7 @@ useEffect(() => {
 
 async function connectWebSocket() {
 
-  const ws = new WebSocket("wss://azure.domtech.co.ke");
+  const ws = new WebSocket("wss://aws.domtech.co.ke");
 
   wsRef.current = ws;
 

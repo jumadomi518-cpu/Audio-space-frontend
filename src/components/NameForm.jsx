@@ -21,7 +21,7 @@ async function handleEnterRoom(e) {
 
   try {
 
-    const res = await fetch("https://azure.domtech.co.ke⁠/check-room", {
+    const res = await fetch("https://aws.domtech.co.ke⁠/check-room", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
